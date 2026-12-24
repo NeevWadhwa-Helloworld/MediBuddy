@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Keep source spreadsheets and row-level data out of the public repository.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Keep row-level predictions out; aggregate reports and charts are shareable.
+reports/test_predictions.csv

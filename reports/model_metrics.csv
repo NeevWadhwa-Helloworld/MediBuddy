@@ -1,0 +1,5 @@
+model,cv_mae_inr,test_mae_inr,test_rmse_inr,test_r2,best_parameters
+Mean baseline,,9593.33846086229,12465.610441715768,-0.0009192486886582252,{}
+Ridge,4235.542714721067,4181.762765234281,5796.480574498878,0.7835783472902434,{'model__alpha': 0.1}
+Random Forest,2578.88058783448,2413.0944029040097,4354.093842112348,0.8778854229354831,"{'model__max_depth': 12, 'model__max_features': 0.8, 'model__min_samples_leaf': 4}"
+Extra Trees,2594.631199851442,2369.1450155995644,4443.429293117319,0.872823026035615,"{'model__max_depth': 12, 'model__max_features': 1.0, 'model__min_samples_leaf': 4}"
